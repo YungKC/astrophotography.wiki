@@ -1,0 +1,32 @@
+## Telescopes
+1. [Celestron EdgeHD 1100](https://www.celestron.com/products/edgehd-11-optical-tube-assembly-cge-dovetail), [manual](https://s3.amazonaws.com/celestron-site-support-files/support_files/1247509962_edgehd91030inst.pdf)
+1. [Skywatcher Esprit 120mm ed triplet apo refractor](https://www.skywatcherusa.com/products/esprit-120mm-ed-triplet-apo-refractor), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/S11420_Esprit120EDT.pdf)
+1. [ASTRO-TECH AT72EDII REFRACTOR OTA FPL-53 F/6](https://www.astronomics.com/astro-tech-at72edii-refractor-ota-fpl-53-f-6.html), [manual]()
+1. [Canon EF Lenses](https://www.usa.canon.com/internet/portal/us/home/products/groups/lenses/ef)
+
+
+## Sensors
+1. [ZWO ASI cameras](https://astronomy-imaging-camera.com/product-category/dso-cameras), [manuals](https://astronomy-imaging-camera.com/manuals-guides)
+   1. ASI 1600mm pro
+   1. ASI 224mc
+   1. ASI 294mc pro
+   1. ASI 290mm
+1. Canon EOS Cameras
+   1. [6D, astro-mod full spectrum](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-6d), [spec](https://www.digicamdb.com/specs/canon_eos-6d/)
+   1. [5D Mark II](https://shop.usa.canon.com/shop/en/catalog/eos-5d-mark-ii-body), [spec](https://www.digicamdb.com/specs/canon_eos-5d-mark-ii/)
+   1. [5D Mark III](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-5d-mark-iii), [spec](https://www.digicamdb.com/specs/canon_eos-5d-mark-iii/)
+
+## Mounts
+1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
+2. [SkyWatcher Star Adventurer](https://www.skywatcherusa.com/collections/star-adventurer/products/star-adventurer-pro-pack), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/StarAdventurer_Manual.pdf)
+
+## Filters
+1. [optolong l-enhence](https://www.highpointscientific.com/optolong-l-enhance-light-pollution-filter-125-inch-lnh-125)
+1. [ZWO uv-ir cut](https://astronomy-imaging-camera.com/product/1-25-uv-ir-cut-filter)
+1. [ZWO LRGB 31mm filters](https://astronomy-imaging-camera.com/product/zwo-lrgb-31mm-filters-2)
+1. [ZWO Narrow Band 31mm filters](https://astronomy-imaging-camera.com/product/zwo-new-narrowband-31mm-filter)
+
+## Accessories
+1. [Astromechanics ASCOM Canon Lens Controller Mark II](https://astromechanics.org/ascom.html)
+1. [M42 extension tubes](https://www.amazon.com/SVBONY-Extension-M42x0-75-Sides-Length/dp/B07BKYQF1H) to match back focus distance
+1. [T2-1.25" adapter](https://astronomy-imaging-camera.com/product/t2-1-25-filter-adapter)
