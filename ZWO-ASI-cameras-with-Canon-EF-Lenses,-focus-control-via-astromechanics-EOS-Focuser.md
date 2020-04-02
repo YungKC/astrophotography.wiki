@@ -10,6 +10,7 @@
 1. total of [44 mm](https://astromechanics.org/ascom.html#assembly_diagram)
    1. 17 (Controller) + 10 (extension tube) + 5 (extension tube) + 12.5 ([ASI 224mc Sensor Spacing](https://astronomy-imaging-camera.com/manuals/ASI224_Manual_EN.pdf)) = 44.5mm
    2. 17 (Controller) + 20 (extension tube) + 6.5 ([ASI 294mm pro Sensor Spacing](https://astronomy-imaging-camera.com/manuals/ASI294_Manual_EN.pdf)) = 43.5mm
+   3. 17 (Controller) + 10 (extension tube) + 11 (ZWO spacer) + 6.5 ([ASI 294mm pro Sensor Spacing](https://astronomy-imaging-camera.com/manuals/ASI294_Manual_EN.pdf)) = 44.5mm
 
 
  
