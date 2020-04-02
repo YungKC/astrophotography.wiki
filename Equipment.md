@@ -11,7 +11,7 @@
    1. ASI 224mc
    1. ASI 294mc pro
    1. ASI 290mm mini
-   1. ASI 174mm
+   1. [ASI 174mm](https://astronomy-imaging-camera.com/manuals/ASI174_Manual_EN.pdf)
 1. Canon EOS Cameras
    1. [6D, astro-mod full spectrum](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-6d), [spec](https://www.digicamdb.com/specs/canon_eos-6d/)
    1. [5D Mark II](https://shop.usa.canon.com/shop/en/catalog/eos-5d-mark-ii-body), [spec](https://www.digicamdb.com/specs/canon_eos-5d-mark-ii/)
