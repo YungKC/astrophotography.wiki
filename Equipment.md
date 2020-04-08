@@ -6,7 +6,7 @@
 
 
 ## Sensors
-1. [ZWO ASI cameras](https://astronomy-imaging-camera.com/product-category/dso-cameras), [manuals](https://astronomy-imaging-camera.com/manuals-guides)
+1. [ZWO ASI cameras](https://astronomy-imaging-camera.com/product-category/dso-cameras), [manuals](https://astronomy-imaging-camera.com/manuals-guides), [compare](https://compare.astronomy-imaging-camera.com/)
    1. ASI 1600mm pro
    1. ASI 224mc
    1. ASI 294mc pro
