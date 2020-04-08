@@ -31,3 +31,6 @@
 1. [Astromechanics ASCOM Canon Lens Controller Mark II](https://astromechanics.org/ascom.html)
 1. [M42 extension tubes](https://www.amazon.com/SVBONY-Extension-M42x0-75-Sides-Length/dp/B07BKYQF1H) to match back focus distance
 1. [T2-1.25" adapter](https://astronomy-imaging-camera.com/product/t2-1-25-filter-adapter)
+
+## online tools
+1. [FOV calculator](http://celestialwonders.com/tools/imageScaleCalc.html)
