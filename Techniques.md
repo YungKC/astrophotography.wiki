@@ -10,4 +10,7 @@
    1. Turn off "optimize darks" option
 1. Optolongl-enhence filter with asi294mc sensor processing
 [Link](https://www.cloudynights.com/topic/681301-bicolor-hoo-in-pixinsight-with-a-dual-narrowband-and-osc-help/)
+1. Extract SHO pallet info from optolong l-eNhence filter:
+
+Extract color Chanels delete the Green channel as it’s synthetic, then use pixel math to combine red and blue to make a new green channel then use lrgb combine  in sho or whatever you want  here is instruction on making the green channel. [Link](https://www.lightvortexastronomy.com/tutorial-narrowband-bicolour-palette-combinations.html). [Video](https://m.youtube.com/watch?v=8lki-TfkrlQ&feature=youtu.be#menu)
 
