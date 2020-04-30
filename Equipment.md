@@ -34,3 +34,4 @@
 
 ## online tools
 1. [FOV calculator](http://celestialwonders.com/tools/imageScaleCalc.html)
+1. [Pixel size optimize](https://astronomy.tools/calculators/ccd_suitability)
