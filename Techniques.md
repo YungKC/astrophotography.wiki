@@ -15,3 +15,4 @@ Extract color Chanels delete the Green channel as it’s synthetic, then use pix
 
 [Mixed Color technique using PS](https://www.pentaxforums.com/forums/groups/135-astrophotography/7839-software-bicolor-narrowband-filter-stock-osc-cameras.html)
 
+1. [Sample PI workflow](http://astrodoc.ca/m97-and-m108/)
