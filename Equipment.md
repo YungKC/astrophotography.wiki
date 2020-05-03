@@ -17,6 +17,18 @@
    1. [5D Mark II](https://shop.usa.canon.com/shop/en/catalog/eos-5d-mark-ii-body), [spec](https://www.digicamdb.com/specs/canon_eos-5d-mark-ii/)
    1. [5D Mark III](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/eos-dslr-and-mirrorless-cameras/dslr/eos-5d-mark-iii), [spec](https://www.digicamdb.com/specs/canon_eos-5d-mark-iii/)
 
+| Sensor | pixelSize | xNum | yNum | xDim | yDim 
+| ------ | --------- | --------- | --------- | --------- 
+| asi 1600mmp | 3.8 | 4656 | 3520 | 17.7 | 13.4 
+| asi 224mc | 3.75 | 1304 | 976 | 4.89 | 3.66 
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
 ## Mounts
 1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
 2. [SkyWatcher Star Adventurer](https://www.skywatcherusa.com/collections/star-adventurer/products/star-adventurer-pro-pack), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/StarAdventurer_Manual.pdf)
