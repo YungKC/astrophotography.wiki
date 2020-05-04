@@ -1,6 +1,7 @@
 ## PixInsight
 
 1. [PixInsight Tutorials](https://pixinsight.com/tutorials/)
+1. [PixInsight 3rd party scripts](http://www.skypixels.at/pixinsight_scripts.html)
 1. [Light Vortex Tutorials](https://www.lightvortexastronomy.com/tutorial-pre-processing-calibrating-and-stacking-images-in-pixinsight.html)
 1. Workflow [link](https://www.cloudynights.com/topic/616865-post-your-pixinsight-processing-flow/page-5#entry9718521), [pdf](https://drive.google.com/drive/folders/1z4OAqCKt8_MUpv3qZwpDhkce_hqfbu0B)
 1. [Workflow video](https://youtu.be/tfrMV1JCYVo)
