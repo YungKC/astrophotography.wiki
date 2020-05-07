@@ -11,3 +11,4 @@
 
 # Resources
 1. [QE curve for asi sensors](http://www.astrosurf.com/buil/atik_vs_zwo/)
+1. [Vegas spectra](http://www.stargazing.net/david/NSI2011/VegaA06-012s06_20110802_1100NonLinearNo0Cal.html)
