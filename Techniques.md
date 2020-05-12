@@ -19,3 +19,5 @@ Extract color Chanels delete the Green channel as it’s synthetic, then use pix
 1. [Sample PI workflow](http://astrodoc.ca/m97-and-m108/)
 
 1. [Visual Spec Spectroscopy](http://www.astrosurf.com/vdesnoux/)
+
+1. [Winjupos tutorial](http://momilika.net/WebPages/ImageProcessing_PostCapture&AS3Processing.htm)
