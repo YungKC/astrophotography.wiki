@@ -66,7 +66,8 @@
    1. 20.0
    1. 21.0 x2
    1. 11.0 mm male to male coupler x3
-
+   1. [Baader 20-29mm varilock](https://www.bhphotovideo.com/c/product/1406332-REG/alpine_astronomical_t2_25y_baader_varilock_29_variable.html/overview)
+   1. [SVBONY SV109 24-35mm M42 Variable Extension Tube](https://www.amazon.com/gp/product/B07PP26KL5/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 
 ## online tools
 1. [FOV calculator](http://celestialwonders.com/tools/imageScaleCalc.html)
