@@ -30,7 +30,7 @@
 | EdgeHD 11 Reducer | - | - | - | - | - | 146 |
 
 ## Backfocus Setup
-1. EF Lens to ASI Cameras (44.0 mm, without filters)
+1. EF Lens to ASI Cameras (44.0 mm, without filters), base: 17mm, or 10, 10.3) + 
    1. with ASI FW: Thick EF Mount(10.3) + Thin Adapter(6.4) + 1.0mm spacers + Filter Wheel(20) + sensor(6.5) = 44.2mm
    1. w.o  ASI FW: Thin EF Mount(10.0) + Thin Adapter(6.4) + 10mm extension + 11mm adapter + sensor(6.5) = 43.9mm
    1. w.o  ASI FW: Thick EF Mount(10.3) + Thick Adapter(15) + 1.5mm spacers + 11mm adapter + sensor(6.5) = 44.2mm
@@ -50,9 +50,23 @@
 1. [SA-200 Spectrum Analyzer](https://www.rspec-astro.com/star-analyser-200/)
 
 ## Accessories
-1. [Astromechanics ASCOM Canon Lens Controller Mark II](https://astromechanics.org/ascom.html)
+1. EF Mounts
+   1. Astromechanics ASCOM Canon Lens Controller Mark II, 17.0 mm depth](https://astromechanics.org/ascom.html)
+   1. Thick base and Thin Base: 10.3 mm, 10.0 mm
+      1. base T2 adapters: 6.4 mm, 15.0 mm
 1. [M42 extension tubes](https://www.amazon.com/SVBONY-Extension-M42x0-75-Sides-Length/dp/B07BKYQF1H) to match back focus distance
 1. [T2-1.25" adapter](https://astronomy-imaging-camera.com/product/t2-1-25-filter-adapter)
+1. [T2 extensions]
+   1. 5.0, 5.0 wide diameter
+   1. 6.2
+   1. 10.0
+   1. 11.5
+   1. 15.0
+   1. 16.5 x2
+   1. 20.0
+   1. 21.0 x2
+   1. 11.0 mm male to male coupler x3
+
 
 ## online tools
 1. [FOV calculator](http://celestialwonders.com/tools/imageScaleCalc.html)
