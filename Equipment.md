@@ -34,6 +34,10 @@
    1. with ASI FW: Thick EF Mount(10.3) + Thin Adapter(6.4) + 1.0mm spacers + Filter Wheel(20) + sensor(6.5) = 44.2mm
    1. w.o  ASI FW: Thin EF Mount(10.0) + Thin Adapter(6.4) + 10mm extension + 11mm adapter + sensor(6.5) = 43.9mm
    1. w.o  ASI FW: Thick EF Mount(10.3) + Thick Adapter(15) + 1.5mm spacers + 11mm adapter + sensor(6.5) = 44.2mm
+1. Note that adding filters will add length to back focus requirement
+   1. Use 11.5mm extension instead of 10mm
+   1. add spacers
+   1. buy 2 or 3 mm T2 extension tubes
 
 ## Mounts
 1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
