@@ -58,7 +58,7 @@
 1. [T2-1.25" adapter](https://astronomy-imaging-camera.com/product/t2-1-25-filter-adapter)
 1. [T2 extensions]
    1. 5.0, 5.0 wide diameter
-   1. 6.2
+   1. 6.0
    1. 10.0
    1. 11.5
    1. 15.0
