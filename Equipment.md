@@ -51,7 +51,7 @@
 
 ## Accessories
 1. EF Mounts
-   1. Astromechanics ASCOM Canon Lens Controller Mark II, 17.0 mm depth](https://astromechanics.org/ascom.html)
+   1. [Astromechanics ASCOM Canon Lens Controller Mark II, 17.0 mm depth](https://astromechanics.org/ascom.html)
    1. Thick base and Thin Base: 10.3 mm, 10.0 mm
       1. base T2 adapters: 6.4 mm, 15.0 mm
 1. [M42 extension tubes](https://www.amazon.com/SVBONY-Extension-M42x0-75-Sides-Length/dp/B07BKYQF1H) to match back focus distance
