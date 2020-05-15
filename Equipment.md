@@ -31,8 +31,9 @@
 
 ## Backfocus Setup
 1. EF Lens to ASI Cameras (44.0 mm, without filters)
-  1. with ASI Filter Wheel: Thick EF Mount(10.3) + Thin Adapter(6.4) + Filter Wheel(20) + sensor(6.5) = 43.2mm
-  1. w.o  ASI Filter Wheel: Thin EF Mount(10.0) + Thin Adapter(6.4) + 10mm extension + 11mm adapter + sensor(6.5) = 43.9mm
+   1. with ASI FW: Thick EF Mount(10.3) + Thin Adapter(6.4) + 1.0mm spacers + Filter Wheel(20) + sensor(6.5) = 44.2mm
+   1. w.o  ASI FW: Thin EF Mount(10.0) + Thin Adapter(6.4) + 10mm extension + 11mm adapter + sensor(6.5) = 43.9mm
+   1. w.o  ASI FW: Thick EF Mount(10.3) + Thick Adapter(15) + 1.5mm spacers + 11mm adapter + sensor(6.5) = 44.2mm
 
 ## Mounts
 1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
