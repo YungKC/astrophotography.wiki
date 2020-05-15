@@ -30,9 +30,10 @@
 | EdgeHD 11 Reducer | - | - | - | - | - | 146 |
 
 ## Backfocus Setup
-1. EF Lens to ASI Cameras
-  1. with ASI Filter Wheel: Thick EF Mount + Thin Adapter + Filter Wheel = 10.3 + 6.4 + 20 + 6.5 = 43.2mm
-  1. w.o  ASI Filter Wheel: Thin EF Mount + Thin Adapter + 10mm extension + 11mm adapter = 10.0 + 6.4 + 10 + 11 + 6.5 = 43.9mm
+1. EF Lens to ASI Cameras (44.0 mm, without filters)
+  1. with ASI Filter Wheel: Thick EF Mount(10.3) + Thin Adapter(6.4) + Filter Wheel(20) + sensor(6.5) = 43.2mm
+  1. w.o  ASI Filter Wheel: Thin EF Mount(10.0) + Thin Adapter(6.4) + 10mm extension + 11mm adapter + sensor(6.5) = 43.9mm
+
 ## Mounts
 1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
 2. [SkyWatcher Star Adventurer](https://www.skywatcherusa.com/collections/star-adventurer/products/star-adventurer-pro-pack), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/StarAdventurer_Manual.pdf)
@@ -42,6 +43,10 @@
 1. [ZWO uv-ir cut](https://astronomy-imaging-camera.com/product/1-25-uv-ir-cut-filter)
 1. [ZWO LRGB 31mm filters](https://astronomy-imaging-camera.com/product/zwo-lrgb-31mm-filters-2)
 1. [ZWO Narrow Band 31mm filters](https://astronomy-imaging-camera.com/product/zwo-new-narrowband-31mm-filter)
+1. [ZWO 850mm IR Pass 1.25" Filter](https://astronomy-imaging-camera.com/product/1-25-ir-850nm-pass-filter)
+1. [GSO #29 Deep Red 1.25" Filter](https://agenaastro.com/articles/choosing-a-color-planetary-filter.html)
+1. [GSO #21 Orange 1.25" Filter](https://agenaastro.com/articles/choosing-a-color-planetary-filter.html)
+1. [SA-200 Spectrum Analyzer](https://www.rspec-astro.com/star-analyser-200/)
 
 ## Accessories
 1. [Astromechanics ASCOM Canon Lens Controller Mark II](https://astromechanics.org/ascom.html)
