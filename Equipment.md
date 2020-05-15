@@ -29,7 +29,10 @@
 | Esprit 120ed | - | - | - | - | - | 75 |
 | EdgeHD 11 Reducer | - | - | - | - | - | 146 |
 
-
+## Backfocus Setup
+1. EF Lens to ASI Cameras
+  1. with ASI Filter Wheel: Thick EF Mount + Thin Adapter + Filter Wheel = 10.3 + 6.4 + 20 + 6.5 = 43.2mm
+  1. w.o  ASI Filter Wheel: Thin EF Mount + Thin Adapter + 10mm extension + 11mm adapter = 10.0 + 6.4 + 10 + 11 + 6.5 = 43.9mm
 ## Mounts
 1. [IOptron CEM 60](https://www.ioptron.com/product-p/7200.htm), [manual](http://www.ioptron.us/Manual/7200_CEM60_Manual.pdf)
 2. [SkyWatcher Star Adventurer](https://www.skywatcherusa.com/collections/star-adventurer/products/star-adventurer-pro-pack), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/StarAdventurer_Manual.pdf)
