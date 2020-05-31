@@ -24,4 +24,4 @@ Extract color Chanels delete the Green channel as it’s synthetic, then use pix
 
 1. [Starnet++](https://theskysearchers.com/viewtopic.php?t=1204)
 
-1. [Satellite Tracking](https://sites.google.com/view/satellitechaser/home), [another](https://www.heavenscape.com/index.html)
+1. [Satellite Tracker](https://sites.google.com/view/satellitechaser/home), [Sky Track](https://www.heavenscape.com/index.html)
