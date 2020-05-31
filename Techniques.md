@@ -23,3 +23,5 @@ Extract color Chanels delete the Green channel as it’s synthetic, then use pix
 1. [Winjupos tutorial](http://momilika.net/WebPages/ImageProcessing_PostCapture&AS3Processing.htm)
 
 1. [Starnet++](https://theskysearchers.com/viewtopic.php?t=1204)
+
+1. [Satellite Tracking](https://sites.google.com/view/satellitechaser/home)
