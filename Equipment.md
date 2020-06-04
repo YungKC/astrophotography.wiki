@@ -1,5 +1,5 @@
 ## Telescopes
-1. [Celestron EdgeHD 1100](https://www.celestron.com/products/edgehd-11-optical-tube-assembly-cge-dovetail), [manual](https://s3.amazonaws.com/celestron-site-support-files/support_files/1247509962_edgehd91030inst.pdf)
+1. [Celestron EdgeHD 1100](https://www.celestron.com/products/edgehd-11-optical-tube-assembly-cge-dovetail), [manual](https://s3.amazonaws.com/celestron-site-support-files/support_files/1247509962_edgehd91030inst.pdf), [white paper](https://s3.amazonaws.com/celestron-site-support-files/support_files/edgehd_whitepaper_final.pdf)
 1. [Skywatcher Esprit 120mm ed triplet apo refractor](https://www.skywatcherusa.com/products/esprit-120mm-ed-triplet-apo-refractor), [manual](https://cdn.shopify.com/s/files/1/0080/7095/5123/files/S11420_Esprit120EDT.pdf)
 1. [ASTRO-TECH AT72EDII REFRACTOR OTA FPL-53 F/6](https://www.astronomics.com/astro-tech-at72edii-refractor-ota-fpl-53-f-6.html), [manual]()
 1. [Canon EF Lenses](https://www.usa.canon.com/internet/portal/us/home/products/groups/lenses/ef)
