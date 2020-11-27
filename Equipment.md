@@ -26,6 +26,7 @@
 | asi 224mc | 3.75 | 1304 | 976 | 4.89 | 3.66 | 12.5 |
 | EF Mount | - | - | - | - | - | 44 |
 | Orion 0.8x Reducer | - | - | - | - | - | 55 |
+| Televue 2x powermate | - | - | - | - | - | 55 |
 | Esprit 120ed | - | - | - | - | - | 75 |
 | EdgeHD 11 Reducer | - | - | - | - | - | 146 |
 
